@@ -1,4 +1,3 @@
-# Technology Stack
 For this project, we are using the MERN stack. These are:
 
 M - MongoDB
