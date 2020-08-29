@@ -1,0 +1,19 @@
+# Application Set-up
+
+## Windows
+
+Prerequisities: Docker, Windows 10 Education or Professional, dos2unix.exe
+
+  1. Install Docker Desktop from https://www.docker.com/products/docker-desktop
+  2. Download dos2unix.exe from https://sourceforge.net/projects/dos2unix/
+  3. Drag init.sh from (course-planner/seed-db) INTO dos2unix.exe (This will automatically convert all line endings from CRLF TO LF)
+  4. Start Docker Desktop
+  5. Navigate to base repository (course-planner)
+  6. Open up terminal/command-line and run `docker-compose up --build`
+  7. Wait until everything starts up
+  8. To test the api is running, go to [localhost:8080/heartbeat](localhost:8080/heartbeat)
+  9. To test the frontend is running, go to [localhost:3000](localhost:3000)
+
+Once you are done CTRL+C and then run the command: `docker-compose down` to stop containers.
+
+
