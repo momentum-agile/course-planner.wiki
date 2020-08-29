@@ -1,6 +1,4 @@
-# Application Set-up
-
-## Windows
+# Windows
 
 Prerequisities: Docker, Windows 10 Education or Professional, dos2unix.exe
 
@@ -16,4 +14,4 @@ Prerequisities: Docker, Windows 10 Education or Professional, dos2unix.exe
 
 Once you are done CTRL+C and then run the command: `docker-compose down` to stop containers.
 
-
+# Mac & Linux
