@@ -8,7 +8,7 @@ At the end of each sprint, the team will merge the latest release into `master` 
 For each release merge, please follow the Release Naming Conventions. The release PR's also require 5 approvals so that the team can thoroughly ensure it has the best working version.
 
 ## Branch name: 
-`feature/CPM-{issue number}-feature-name`
+`feature/CPM-{issue number}-feature-name` OR `bug/CPM-{issue number}-bug-name` 
 
 ## PR name:
 Use this name when merging from your own branch to `pre-master`:
